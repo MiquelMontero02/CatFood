@@ -1,0 +1,11 @@
+{
+  "name": "catfood-tracker",
+  "version": "1.0.0",
+  "description": "SPA sencilla en HTML, CSS y JS vanilla servida en Node.js para registrar las comidas de tus gatos en sobres.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["cats", "feeding", "tracker", "spa", "nodejs"],
+  "license": "MIT"
+}
